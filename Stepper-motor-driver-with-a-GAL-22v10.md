@@ -1,5 +1,3 @@
-# Stepper motor driver
-
 The following project is to create a stepper motor driver from a GAL 22v10, the listing material is in the [ReadMe](../blob/master/README.md) section.
 The code was writen in ABEL-HDL language which was used in ispEXPERT System to compile the program in Max loader and finally burn the program to a GAL in ChipMAX. These systems are obsolete so it'd be hard to find any of these components around there.
 
